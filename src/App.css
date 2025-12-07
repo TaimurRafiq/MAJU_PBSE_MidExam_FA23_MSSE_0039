@@ -1,0 +1,144 @@
+/* Global Reset & Font */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+.App {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Header Styling */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+/* Input Section (The Form) */
+.filter-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  text-align: left;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #34495e;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Button Styling */
+.search-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.search-btn:hover {
+  background-color: #2980b9;
+}
+
+.search-btn:active {
+  transform: scale(0.98);
+}
+
+/* Results Section */
+.results-section {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.error-msg {
+  color: #e74c3c;
+  font-weight: bold;
+  background: #fadbd8;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Car Card Styling */
+.car-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: flex-start; /* Aligns text to top */
+  text-align: left;
+  border-left: 5px solid #3498db; /* Blue accent line */
+  transition: transform 0.2s;
+}
+
+.car-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.car-details h3 {
+  margin: 0 0 5px 0;
+  color: #2c3e50;
+}
+
+.car-meta {
+  margin: 0;
+  color: #7f8c8d;
+  font-size: 0.95rem;
+}
+
+/* Justification Box (The "Why") */
+.justification-box {
+  margin-top: 15px;
+  background-color: #e8f6f3; /* Light green/teal bg */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1f2eb;
+  color: #16a085;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

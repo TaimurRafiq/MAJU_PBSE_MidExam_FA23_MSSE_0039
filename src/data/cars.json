@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "make": "Suzuki",
+    "model": "Alto VXL",
+    "price": 2935000,
+    "fuel_type": "Petrol",
+    "usage_type": "City",
+    "mileage": 22,
+    "trunk_space": "Small",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Suzuki+Alto"
+  },
+  {
+    "id": 2,
+    "make": "Suzuki",
+    "model": "Cultus VXR",
+    "price": 3850000,
+    "fuel_type": "Petrol",
+    "usage_type": "City",
+    "mileage": 16,
+    "trunk_space": "Medium",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Suzuki+Cultus"
+  },
+  {
+    "id": 3,
+    "make": "Honda",
+    "model": "City 1.2L",
+    "price": 4699000,
+    "fuel_type": "Petrol",
+    "usage_type": "Family",
+    "mileage": 14,
+    "trunk_space": "Large",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Honda+City"
+  },
+  {
+    "id": 4,
+    "make": "Toyota",
+    "model": "Yaris GLI",
+    "price": 4499000,
+    "fuel_type": "Petrol",
+    "usage_type": "Family",
+    "mileage": 13,
+    "trunk_space": "Large",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Toyota+Yaris"
+  },
+  {
+    "id": 5,
+    "make": "Haval",
+    "model": "Jolion HEV",
+    "price": 9300000,
+    "fuel_type": "Hybrid",
+    "usage_type": "Family",
+    "mileage": 20,
+    "trunk_space": "Large",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Haval+Jolion"
+  },
+  {
+    "id": 6,
+    "make": "Daihatsu",
+    "model": "Mira (Used)",
+    "price": 2500000,
+    "fuel_type": "Petrol",
+    "usage_type": "City",
+    "mileage": 24,
+    "trunk_space": "Small",
+    "img": "https://dummyimage.com/300x200/cccccc/000000&text=Daihatsu+Mira"
+  }
+]
